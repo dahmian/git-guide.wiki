@@ -9,6 +9,7 @@ First, let's create a new git repository on your local machine
     git init
 
 Git status is a great command, it gives you a status update and it very often tells you commands relevant to your current situation. Let's try it out right now.
+##### 2. Status
 
     git status
 
