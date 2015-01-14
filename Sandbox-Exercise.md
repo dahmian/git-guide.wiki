@@ -1,4 +1,4 @@
-This is a exercise for people who have not used git before. This guide walks you through setting up a git repository from scratch, and how to add a file to version control.
+This is a exercise for people who have not used git before. This guide walks you through setting up a git repository from scratch, and how to add a file to version control. This guide assumes you already have git installed.
 
 First, let's create a new git repository on your local machine by entering the following commands into your command line:
 ##### 1. Set up
