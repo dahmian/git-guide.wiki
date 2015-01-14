@@ -1,1 +1,1 @@
-Welcome to the git-guide wiki!
+This is a quick start guide to using git.
