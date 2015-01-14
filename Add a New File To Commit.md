@@ -18,9 +18,9 @@ To finalize the commit, just write a commit message and save the message to disk
 
 ### Variants
 ##### Add multiple files with wild cards
-> add *.txt
+> git add *.txt
 
 ##### Add folders
-> add foldername
+> git add foldername
 
 Note that this will add all files inside the folder "foldername". Git does not actually store folders in version control, it stores files with their folder pathnames. So if you try to add folder with no files in it, nothing will happen.
