@@ -1,3 +1,5 @@
+This is a simple exercise to see how git works. It guides you through setting up a git repository from scratch, and how to add a file to the version control.
+
 #### Setting up a Sandbox
 Create a new git repository on your local machine
 
@@ -32,9 +34,9 @@ This time, git tells us that we don't have anything left to commit. Let's try ma
     pwd > test.txt
     git status
 
-Git status tells us that we modified the test.txt file. It also gives us a few commands that we can use. Let's try discarding our change.
+Git status tells us that we modified the test.txt file. While we have modified the file, git is not yet tracking the change. To get the change tracked we need to add the file and commit the change, just like before
 
-    git checkout -- test.txt
-    git status
+    git add test.txt
+    git commit -v
 
-We can see that we're back to a clean working directory.
+Take a close look at the window after running commit -v. Notice that it lists out the files that are in the commit, and gives us a diff of the change.
