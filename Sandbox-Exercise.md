@@ -21,7 +21,7 @@ Let's create a new file and then run git status again.
     touch test.txt
     git status
 
-Now git status tells us that we have an untracked file. This just means we created a file, but we didn't put it into version control. Being the great command that it is, git status even tells us the command that we need to add files to version control.
+Git status tells us that we have an untracked file. This just means we created a file, but we didn't put it into version control. Being the great command that it is, git status even tells us the command that we need to add files to version control.
 
 ##### 4. Add File
 
@@ -33,11 +33,14 @@ This time, git status tells us that we have marked a file for a commit, but we h
 
     git commit -v
 
-Git's ready to commit the change, but it needs some information from us. Git needs a text description of the commit. To accomplish this, git opens up a text editor. Just write a message and write it to disk to make the commit. After that, let's run git status one last time.
+Git's ready to commit the change, but it needs some information from us. Git needs a text description of the commit. To accomplish this, git opens up a text editor. Just write a message and write it to disk to make the commit. After that, let's run git status again.
 
     git status
 
-This time, git tells us that we don't have anything left to commit. Let's try making a change and seeing what happens.
+This time, git tells us that we don't have anything left to commit.
+
+##### 6. Modify
+Now that we have a file under version control, let's try making a change and seeing what happens.
 
     pwd > test.txt
     git status
