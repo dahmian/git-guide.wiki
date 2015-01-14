@@ -6,7 +6,7 @@ Create a new git repository on your local machine
     git init
 
 Run git status to see what's happened
-    git status
+> git status
 
     On branch master
 
