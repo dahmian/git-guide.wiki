@@ -10,3 +10,7 @@ Download other people's changes before uploading your own.
 
 Upload your changes
 > git push
+
+### Variants
+##### Dealing with Conflicts
+Conflicts happen when you try to merge changes. This can happen when try to download changes. Git usually resolves changes itself, but sometimes it needs your help.
