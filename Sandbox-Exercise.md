@@ -1,6 +1,7 @@
 This is a exercise for people who have not used git before. This guide walks you through setting up a git repository from scratch, and how to add a file to version control.
 
 First, let's create a new git repository on your local machine
+##### 1. Set up
 
     cd ~/
     mkdir git-sandbox
