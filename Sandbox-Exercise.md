@@ -16,7 +16,7 @@ Git should tell you that your on a branch called "master", and that there is not
     touch test.txt
     git status
 
-Now git status tells us that we have an untracked file. This simply means that it's a file that's not under version control. Git status actually tells us how we can start tracking this file.
+Now git status tells us that we have an untracked file. This just means we created a file, but we didn't put it into version control. Being the great command that it is, git status even tells us the command that we need to add files to version control.
 
     git add test.txt
     git status
