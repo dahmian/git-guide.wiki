@@ -32,3 +32,9 @@ This time, git tells us that we don't have anything left to commit. Let's try ma
     pwd > test.txt
     git status
 
+Git status tells us that we modified the test.txt file. It also gives us a few commands that we can use. Let's try discarding our change.
+
+    git checkout -- test.txt
+    git status
+
+We can see that we're back to a clean working directory.
