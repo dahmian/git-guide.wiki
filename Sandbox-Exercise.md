@@ -7,7 +7,7 @@ First, let's create a new git repository on your local machine
     cd git-sandbox
     git init
 
-Git status is a great command, it gives you a status update and it very often tells you commands for your current situation. Let's try it out right now.
+Git status is a great command, it gives you a status update and it very often tells you commands relevant to your current situation. Let's try it out right now.
 
     git status
 
