@@ -1,6 +1,6 @@
 ### Recipe
-    add new.txt
-    commit -v
+    git add new.txt
+    git commit -v
 
 ### Step by Step Breakdown
 Make a new file
