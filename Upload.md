@@ -3,6 +3,8 @@
     git push
 
 ### Step by Step Breakdown
+This recipe is the most simple form of uploading your changes. Often this is all you will need, but it only works when your working on on an established branch. It's also assuming that there are no merge conflicts.
+
 Download other people's changes before uploading your own.
 > git pull --rebase
 
