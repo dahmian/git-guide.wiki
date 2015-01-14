@@ -12,6 +12,7 @@ Git status is a great command, it gives you a status update, and it very often t
     git status
 
 Git should tell you that your on a branch called "master", and that there is nothing to commit. It also gives you some useful instructions on how to proceed. Let's create a new file and then run git status again.
+
     touch test.txt
     git status
 
