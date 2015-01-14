@@ -1,2 +1,2 @@
-[Add Files](Add-Files)
-[Upload] (Upload)
+* [Add Files](Add-Files)
+* [Upload] (Upload)
