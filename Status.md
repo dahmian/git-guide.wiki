@@ -1,0 +1,2 @@
+This command is invaluable. While it is very useful in giving you the status of whatever you are working on, it also gives you suggestions. If you don't know what to do, running git status will often give you commands that are applicable to your current situation.
+> git status
