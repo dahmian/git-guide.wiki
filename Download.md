@@ -1,0 +1,2 @@
+### Recipe
+    git pull --rebase
