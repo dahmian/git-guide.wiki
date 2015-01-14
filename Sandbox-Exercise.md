@@ -1,6 +1,5 @@
 This is a simple exercise to see how git works. It guides you through setting up a git repository from scratch, and how to add a file to the version control.
 
-#### Setting up a Sandbox
 Create a new git repository on your local machine
 
     cd ~/
