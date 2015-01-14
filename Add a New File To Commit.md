@@ -21,6 +21,7 @@ To finalize the commit, just write a commit message and save the message to disk
 > add *.txt
 
 
+
 ##### Add folders
 > add foldername
 
