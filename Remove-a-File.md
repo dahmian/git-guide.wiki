@@ -1,3 +1,8 @@
+#### Recipe
+    git rm file.txt
+    git commit -v
+
+#### Step by Step Breakdown
 Remove a file, or files, from version control
 > git rm file.txt
 
