@@ -1,7 +1,6 @@
 ### Recipe
-> add new.txt
-
-> commit -v
+    > add new.txt
+    > commit -v
 
 ### Step by Step Breakdown
 Make a new file
