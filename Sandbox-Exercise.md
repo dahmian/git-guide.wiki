@@ -15,16 +15,20 @@ Git should tell you that your on a branch called "master", and that there is not
     git status
 
 Now git status tells us that we have an untracked file. This simply means that it's a file that's not under version control. Git status actually tells us how we can start tracking this file.
+
     git add test.txt
     git status
 
 This time, git status tells us that we have marked a file for a commit, but we haven't finished the commit. Git status does give us some instruction here, but it's telling us how to undo the add. Instead, let's finish the commit:
+
     git commit -v
 
 Git's ready to commit the change, but it needs some information from us. Git needs a text description of the commit. To accomplish this, git opens up a text editor. Just write a message and write it to disk to make the commit. After that, let's run git status one last time.
+
     git status
 
 This time, git tells us that we don't have anything left to commit. Let's try making a change and seeing what happens.
+
     pwd > test.txt
     git status
 
