@@ -1,4 +1,4 @@
-This is a simple exercise to see how git works. It guides you through setting up a git repository from scratch, and how to add a file to the version control.
+It is a exercise people who have not used git before. This guide walks you through setting up a git repository from scratch, and how to add a file to version control.
 
 Create a new git repository on your local machine
 
