@@ -14,6 +14,7 @@ Upload your changes
 ### Variants
 ##### Dealing with Conflicts
 Conflicts happen when you try to merge changes. This can happen when try to download changes. Git usually resolves changes itself, but sometimes it needs your help. In this example, git pull --rebase ran into a conflict because someone else made a change to the same file and line that I changed. So git informed me that there was a conflict. If I do a git status, I can see which files are in conflict. If I open up the file in conflict I see this:
+
     <<<<<<< HEAD
     my change
     =======
