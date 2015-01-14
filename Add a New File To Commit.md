@@ -20,8 +20,6 @@ To finalize the commit, just write a commit message and save the message to disk
 ##### Add multiple files with wild cards
 > add *.txt
 
-
-
 ##### Add folders
 > add foldername
 
