@@ -1,6 +1,6 @@
 This is a exercise for people who have not used git before. This guide walks you through setting up a git repository from scratch, and how to add a file to version control.
 
-First, let's create a new git repository on your local machine
+First, let's create a new git repository on your local machine by entering the following commands into your command line:
 ##### 1. Set up
 
     cd ~/
@@ -8,15 +8,17 @@ First, let's create a new git repository on your local machine
     cd git-sandbox
     git init
 
+Git init sets up a folder called .git that contains all the information git needs to run a repository.
+
 ##### 2. Status
-Git status is a great command, it gives you a status update and it very often tells you commands relevant to your current situation. Let's try it out right now.
+Now that we have a repo set up, we want to learn more about it. Git status can tell us what our current state is and it very often tells you commands relevant to your current situation. Let's try it out right now, enter the following into your command line:
 
     git status
 
-Git should tell you that your on a branch called "master", and that there is nothing to commit. It also gives you some useful instructions on how to proceed.
+Git should tell you that your on a branch called "master", and that there is nothing to commit. You should also note that git status very helpfully gives you some instruction on how to add a file.
 
 ##### 3. Create file
-Let's create a new file and then run git status again.
+Create a new file, and run git status to see how things changed:
 
     touch test.txt
     git status
@@ -24,11 +26,12 @@ Let's create a new file and then run git status again.
 Git status tells us that we have an untracked file. This just means we created a file, but we didn't put it into version control. Being the great command that it is, git status even tells us the command that we need to add files to version control.
 
 ##### 4. Add File
+Git add marks a file to be included into a commit:
 
     git add test.txt
     git status
 
-This time, git status tells us that we have marked a file for a commit, but we haven't finished the commit. Git status does give us some instruction here, but it's telling us how to undo the add. Instead, let's finish the commit:
+This time, git status tells us that we have marked a file for a commit, but we haven't finished the commit. Git status does give us some instruction here, but it's not relevant right now. Instead, let's finish the commit.
 ##### 5. Commit
 
     git commit -v
