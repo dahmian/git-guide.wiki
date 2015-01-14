@@ -8,22 +8,28 @@ First, let's create a new git repository on your local machine
     cd git-sandbox
     git init
 
-Git status is a great command, it gives you a status update and it very often tells you commands relevant to your current situation. Let's try it out right now.
 ##### 2. Status
+Git status is a great command, it gives you a status update and it very often tells you commands relevant to your current situation. Let's try it out right now.
 
     git status
 
-Git should tell you that your on a branch called "master", and that there is nothing to commit. It also gives you some useful instructions on how to proceed. Let's create a new file and then run git status again.
+Git should tell you that your on a branch called "master", and that there is nothing to commit. It also gives you some useful instructions on how to proceed.
+
+##### 3. Create file
+Let's create a new file and then run git status again.
 
     touch test.txt
     git status
 
 Now git status tells us that we have an untracked file. This just means we created a file, but we didn't put it into version control. Being the great command that it is, git status even tells us the command that we need to add files to version control.
 
+##### 4. Add File
+
     git add test.txt
     git status
 
 This time, git status tells us that we have marked a file for a commit, but we haven't finished the commit. Git status does give us some instruction here, but it's telling us how to undo the add. Instead, let's finish the commit:
+##### 5. Commit
 
     git commit -v
 
