@@ -17,10 +17,10 @@ Git will display information about the commit, and prompt you for a text descrip
 To finalize the commit, just write a commit message and save the message to disk. If you don't want to commit, just quit without writing to disk.
 
 ### Variants
-Add multiple files with wild cards
+#### Add multiple files with wild cards
 > add *.txt
 
-Add folders
+#### Add folders
 > add foldername
 
 Note that this will add all files inside the folder "foldername". Git does not actually store folders in version control, it stores files with their folder pathnames. So if you try to add folder with no files in it, nothing will happen.
